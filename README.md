@@ -15,7 +15,7 @@ flowchart LR
     D -->|no| Cero[0]
 ```
 
-Con el ejemplo de Python, 6 visitas y 4 clics:
+Con el ejemplo de 6 visitas y 4 clics:
 
 | Entrada | Valor | Peso | Aporte |
 |---|---:|---:|---:|
