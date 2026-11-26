@@ -1,0 +1,28 @@
+@perceptron_HostAddress = http://localhost:5227
+
+GET {{perceptron_HostAddress}}/perceptron
+Accept: text/plain
+
+###
+
+POST {{perceptron_HostAddress}}/evaluar
+Content-Type: application/json
+Accept: application/json
+
+{
+  "visitas": 6,
+  "clics": 4
+}
+
+###
+
+POST {{perceptron_HostAddress}}/evaluar
+Content-Type: application/json
+Accept: application/json
+
+{
+  "visitas": 2,
+  "clics": 1
+}
+
+###
